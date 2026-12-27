@@ -1,12 +1,12 @@
 {
   "username": "theaadishjain",
-  "generated_at": "2026-12-26T13:00:19Z",
+  "generated_at": "2026-12-27T13:14:57Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
   "total_contributions": 363,
-  "active_days": 258,
+  "active_days": 253,
   "avg_per_active_day": 1.4,
   "current_streak": {
     "length": 0,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 10
+      "total": 4
     },
     {
       "month": "2026-01",
@@ -78,10 +78,6 @@
   ],
   "month_labels": [
     {
-      "label": "Dec",
-      "span": 2
-    },
-    {
       "label": "Jan",
       "span": 4
     },
@@ -127,45 +123,10 @@
     },
     {
       "label": "Dec",
-      "span": 3
+      "span": 4
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 2,
-      "level": 2
-    },
-    {
-      "date": "2025-12-25",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-26",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-27",
-      "count": 1,
-      "level": 1
-    },
     {
       "date": "2025-12-28",
       "count": 2,
@@ -1983,6 +1944,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
